@@ -5,7 +5,6 @@
     "Agilent Technologies",
     "Airbus India",
     "Alteryx",
-    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -16,7 +15,6 @@
     "Bayer",
     "Bentley Systems",
     "Blackhawk Network",
-    "Boehringer Ingelheim",
     "Bristol Myers Squibb",
     "Broadridge",
     "CME Group",
@@ -27,6 +25,7 @@
     "Ciena",
     "Cigna",
     "Clari",
+    "Cognizant",
     "Cohesity",
     "CoinDCX",
     "Commonwealth Bank of Australia",
@@ -68,6 +67,7 @@
     "Sabre",
     "SentinelOne",
     "Shell",
+    "Sun Life",
     "Sun Pharma",
     "The Coca-Cola Company",
     "TheMathCompany",
@@ -81,9 +81,8 @@
     "Weights & Biases",
     "Workday",
     "Zendesk",
-    "Zoom",
-    "Zurich Insurance Group"
+    "Zoom"
   ],
-  "last_notice_utc": "2026-11-28T22:04:29.231732+00:00",
+  "last_notice_utc": "2026-11-28T22:17:58.324540+00:00",
   "official_source_count": 757
 }
