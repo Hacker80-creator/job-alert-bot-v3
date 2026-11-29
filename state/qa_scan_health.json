@@ -4,7 +4,6 @@
     "3M",
     "Agilent Technologies",
     "Airbus India",
-    "Alteryx",
     "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
@@ -18,7 +17,7 @@
     "Blackhawk Network",
     "Bristol Myers Squibb",
     "Broadridge",
-    "CVS Health",
+    "CME Group",
     "Cadence",
     "Chegg",
     "Chronosphere",
@@ -29,6 +28,7 @@
     "Cohesity",
     "CoinDCX",
     "Commonwealth Bank of Australia",
+    "Contentsquare",
     "DBS Bank",
     "Dr. Reddy\u2019s Laboratories",
     "F5",
@@ -55,7 +55,6 @@
     "NXP Semiconductors",
     "Nasdaq",
     "PhonePe",
-    "Pixxel",
     "Postman",
     "Proofpoint",
     "Rackspace Technology",
@@ -68,7 +67,6 @@
     "Shell",
     "Sun Life",
     "Sun Pharma",
-    "Tessolve",
     "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
@@ -81,6 +79,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-11-29T03:22:29.608858+00:00",
+  "last_notice_utc": "2026-11-29T03:33:36.894358+00:00",
   "official_source_count": 757
 }
