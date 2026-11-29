@@ -5,7 +5,7 @@
     "Acer",
     "Agilent Technologies",
     "Airbus India",
-    "Alteryx",
+    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -26,6 +26,7 @@
     "Ciena",
     "Cigna",
     "Clari",
+    "ClearTax",
     "Cognizant",
     "Cohesity",
     "CoinDCX",
@@ -74,7 +75,6 @@
     "SentinelOne",
     "Shell",
     "Sonata Software",
-    "Spinny",
     "Sun Life",
     "Sun Pharma",
     "Tata 1mg",
@@ -92,6 +92,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-11-29T13:38:37.344477+00:00",
+  "last_notice_utc": "2026-11-29T14:17:30.361603+00:00",
   "official_source_count": 757
 }
