@@ -5,7 +5,6 @@
     "Agilent Technologies",
     "Airbus India",
     "Alteryx",
-    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -18,8 +17,6 @@
     "Blackhawk Network",
     "Bristol Myers Squibb",
     "Broadridge",
-    "CME Group",
-    "CVS Health",
     "Cadence",
     "Chegg",
     "Chronosphere",
@@ -32,6 +29,7 @@
     "Commonwealth Bank of Australia",
     "DBS Bank",
     "Darwinbox",
+    "Digit Insurance",
     "Dr. Reddy\u2019s Laboratories",
     "F5",
     "FedEx",
@@ -42,6 +40,7 @@
     "Intel",
     "Iterable",
     "KLA",
+    "LG Soft India",
     "LSEG",
     "LeadSquared",
     "Levi Strauss & Co.",
@@ -88,6 +87,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-11-29T07:22:16.198082+00:00",
+  "last_notice_utc": "2026-11-29T13:26:10.938389+00:00",
   "official_source_count": 732
 }
