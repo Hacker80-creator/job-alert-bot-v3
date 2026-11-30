@@ -4,7 +4,6 @@
     "3M",
     "Agilent Technologies",
     "Airbus India",
-    "Alteryx",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -18,6 +17,7 @@
     "Bristol Myers Squibb",
     "Broadridge",
     "CME Group",
+    "CVS Health",
     "Cadence",
     "Chegg",
     "Chronosphere",
@@ -52,7 +52,6 @@
     "NXP Semiconductors",
     "Nasdaq",
     "PhonePe",
-    "Porter",
     "Postman",
     "Proofpoint",
     "Rackspace Technology",
@@ -76,6 +75,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-11-30T14:48:54.911576+00:00",
+  "last_notice_utc": "2026-11-30T15:25:33.334149+00:00",
   "official_source_count": 732
 }
