@@ -2,7 +2,6 @@
   "allowlist_count": 988,
   "failed_sources": [
     "3M",
-    "ANZ",
     "Agilent Technologies",
     "Airbus India",
     "Alteryx",
@@ -20,6 +19,7 @@
     "Bristol Myers Squibb",
     "Broadridge",
     "CME Group",
+    "CVS Health",
     "Cadence",
     "Chegg",
     "Chronosphere",
@@ -41,7 +41,6 @@
     "Intel",
     "Iterable",
     "KLA",
-    "LG Soft India",
     "LSEG",
     "Levi Strauss & Co.",
     "Logitech",
@@ -71,9 +70,7 @@
     "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
-    "Trane Technologies",
     "TransUnion",
-    "Tricentis",
     "Valeo",
     "Waters Corporation",
     "Weights & Biases",
@@ -81,6 +78,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-11-30T14:49:44.651057+00:00",
+  "last_notice_utc": "2026-11-30T16:59:05.722170+00:00",
   "official_source_count": 757
 }
