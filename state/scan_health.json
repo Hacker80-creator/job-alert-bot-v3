@@ -5,6 +5,7 @@
     "Agilent Technologies",
     "Airbus India",
     "Alteryx",
+    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -18,7 +19,6 @@
     "Bristol Myers Squibb",
     "Broadridge",
     "CME Group",
-    "CVS Health",
     "Cadence",
     "Chegg",
     "Chronosphere",
@@ -56,7 +56,6 @@
     "Postman",
     "Proofpoint",
     "Rackspace Technology",
-    "Raytheon Technologies",
     "Rockwell Automation",
     "Rupeek",
     "S&P Global",
@@ -75,6 +74,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-01T05:11:33.958145+00:00",
+  "last_notice_utc": "2026-12-01T06:55:41.337083+00:00",
   "official_source_count": 732
 }
