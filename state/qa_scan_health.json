@@ -17,6 +17,7 @@
     "Blackhawk Network",
     "Bristol Myers Squibb",
     "Broadridge",
+    "CME Group",
     "CVS Health",
     "Cadence",
     "Chegg",
@@ -34,8 +35,8 @@
     "FedEx",
     "Genesys",
     "HDFC ERGO",
-    "HealthifyMe",
     "Hightouch",
+    "Honeywell",
     "IQVIA",
     "Illumina",
     "Intel",
@@ -58,6 +59,7 @@
     "Postman",
     "Proofpoint",
     "Rackspace Technology",
+    "Raytheon Technologies",
     "Rockwell Automation",
     "Rupeek",
     "S&P Global",
@@ -71,6 +73,7 @@
     "Thoughtworks",
     "TransUnion",
     "Tricentis",
+    "Udemy",
     "Valeo",
     "Waters Corporation",
     "Weights & Biases",
@@ -78,6 +81,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-01T07:25:02.773236+00:00",
+  "last_notice_utc": "2026-12-01T23:55:00.731776+00:00",
   "official_source_count": 757
 }
