@@ -4,6 +4,7 @@
     "3M",
     "Agilent Technologies",
     "Airbus India",
+    "Alteryx",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -66,7 +67,6 @@
     "Sun Pharma",
     "The Coca-Cola Company",
     "Thoughtworks",
-    "Trane Technologies",
     "TransUnion",
     "Valeo",
     "Waters Corporation",
@@ -75,6 +75,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-11-30T15:25:33.334149+00:00",
+  "last_notice_utc": "2026-12-01T05:11:33.958145+00:00",
   "official_source_count": 732
 }
