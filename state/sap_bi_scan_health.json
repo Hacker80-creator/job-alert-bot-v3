@@ -19,6 +19,7 @@
     "Bristol Myers Squibb",
     "Broadridge",
     "CME Group",
+    "CVS Health",
     "Cadence",
     "Chegg",
     "Chronosphere",
@@ -30,7 +31,6 @@
     "CoinDCX",
     "Commonwealth Bank of Australia",
     "DBS Bank",
-    "Dozee",
     "Dr. Reddy\u2019s Laboratories",
     "F5",
     "FedEx",
@@ -43,6 +43,7 @@
     "Iterable",
     "KLA",
     "LSEG",
+    "Lazada",
     "Levi Strauss & Co.",
     "Logitech",
     "MUFG",
@@ -57,6 +58,7 @@
     "Nasdaq",
     "PhonePe",
     "Postman",
+    "Presidio",
     "Proofpoint",
     "Rackspace Technology",
     "Raytheon Technologies",
@@ -72,6 +74,7 @@
     "TheMathCompany",
     "Thoughtworks",
     "TransUnion",
+    "Tricentis",
     "Udemy",
     "Valeo",
     "Waters Corporation",
@@ -80,6 +83,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-03T09:06:33.414658+00:00",
+  "last_notice_utc": "2026-12-03T20:08:52.650740+00:00",
   "official_source_count": 757
 }
