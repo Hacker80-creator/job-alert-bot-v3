@@ -18,7 +18,6 @@
     "Blackhawk Network",
     "Bristol Myers Squibb",
     "Broadridge",
-    "CME Group",
     "CVS Health",
     "Cadence",
     "Chegg",
@@ -42,8 +41,8 @@
     "Intel",
     "Iterable",
     "KLA",
+    "LG Soft India",
     "LSEG",
-    "Lazada",
     "Levi Strauss & Co.",
     "Logitech",
     "MUFG",
@@ -58,7 +57,7 @@
     "Nasdaq",
     "PhonePe",
     "Postman",
-    "Presidio",
+    "Principal Financial Group",
     "Proofpoint",
     "Rackspace Technology",
     "Raytheon Technologies",
@@ -70,6 +69,7 @@
     "Shell",
     "Sun Life",
     "Sun Pharma",
+    "Tessolve",
     "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
@@ -83,6 +83,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-03T20:08:52.650740+00:00",
+  "last_notice_utc": "2026-12-04T07:10:40.173422+00:00",
   "official_source_count": 757
 }
