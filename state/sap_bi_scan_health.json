@@ -36,8 +36,8 @@
     "FedEx",
     "Genesys",
     "HSBC",
-    "Hero MotoCorp",
     "Hightouch",
+    "ICICI Securities",
     "IQVIA",
     "Illumina",
     "Intel",
@@ -61,6 +61,7 @@
     "Principal Financial Group",
     "Proofpoint",
     "Rackspace Technology",
+    "Raytheon Technologies",
     "Rockwell Automation",
     "Rupeek",
     "S&P Global",
@@ -69,7 +70,6 @@
     "Shell",
     "Sun Life",
     "Sun Pharma",
-    "TIAA",
     "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
@@ -83,6 +83,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-04T19:27:25.197356+00:00",
+  "last_notice_utc": "2026-12-04T23:59:44.351098+00:00",
   "official_source_count": 757
 }
