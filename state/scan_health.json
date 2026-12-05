@@ -5,6 +5,7 @@
     "Agilent Technologies",
     "Airbus India",
     "Alteryx",
+    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -66,7 +67,6 @@
     "Rupeek",
     "S&P Global",
     "Sabre",
-    "SatSure",
     "SentinelOne",
     "Shell",
     "Sun Life",
@@ -83,6 +83,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-05T00:11:27.351368+00:00",
+  "last_notice_utc": "2026-12-05T01:03:30.062812+00:00",
   "official_source_count": 732
 }
