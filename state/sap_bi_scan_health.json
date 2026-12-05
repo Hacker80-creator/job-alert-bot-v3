@@ -4,7 +4,6 @@
     "3M",
     "Agilent Technologies",
     "Airbus India",
-    "Alteryx",
     "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
@@ -37,7 +36,6 @@
     "Genesys",
     "HSBC",
     "Hightouch",
-    "ICICI Securities",
     "IQVIA",
     "Illumina",
     "Intel",
@@ -70,7 +68,7 @@
     "Shell",
     "Sun Life",
     "Sun Pharma",
-    "The Coca-Cola Company",
+    "Syngene International",
     "TheMathCompany",
     "Thoughtworks",
     "TransUnion",
@@ -83,6 +81,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-04T23:59:44.351098+00:00",
+  "last_notice_utc": "2026-12-05T09:08:01.360588+00:00",
   "official_source_count": 757
 }
