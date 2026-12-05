@@ -42,6 +42,7 @@
     "Iterable",
     "KLA",
     "LSEG",
+    "LeadSquared",
     "Levi Strauss & Co.",
     "Logitech",
     "MUFG",
@@ -57,8 +58,6 @@
     "Nasdaq",
     "Ola",
     "PhonePe",
-    "Pixxel",
-    "Porter",
     "Postman",
     "Principal Financial Group",
     "Proofpoint",
@@ -70,9 +69,9 @@
     "Sabre",
     "SentinelOne",
     "Shell",
-    "Sonata Software",
     "Sun Life",
     "Sun Pharma",
+    "Tata 1mg",
     "The Coca-Cola Company",
     "Thoughtworks",
     "TransUnion",
@@ -85,6 +84,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-05T18:17:25.771870+00:00",
+  "last_notice_utc": "2026-12-05T20:32:38.179155+00:00",
   "official_source_count": 732
 }
