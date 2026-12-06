@@ -6,7 +6,6 @@
     "Affine",
     "Agilent Technologies",
     "Airbus India",
-    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -45,6 +44,7 @@
     "Intel",
     "Iterable",
     "KLA",
+    "LG Soft India",
     "LSEG",
     "LeadSquared",
     "Levi Strauss & Co.",
@@ -75,11 +75,10 @@
     "SentinelOne",
     "Shell",
     "Sonata Software",
-    "Spinny",
+    "Sun Life",
     "Sun Pharma",
     "Tata 1mg",
     "Tessolve",
-    "The Coca-Cola Company",
     "Thoughtworks",
     "TransUnion",
     "Udemy",
@@ -91,6 +90,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-06T08:19:45.845438+00:00",
+  "last_notice_utc": "2026-12-06T13:29:18.648751+00:00",
   "official_source_count": 732
 }
