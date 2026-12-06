@@ -27,7 +27,7 @@
     "Ciena",
     "Cigna",
     "Clari",
-    "ClearTax",
+    "Cognizant",
     "Cohesity",
     "CoinDCX",
     "Commonwealth Bank of Australia",
@@ -67,7 +67,6 @@
     "Postman",
     "Proofpoint",
     "Rackspace Technology",
-    "Rapido",
     "Raytheon Technologies",
     "Rockwell Automation",
     "Rupeek",
@@ -75,9 +74,7 @@
     "Sabre",
     "SentinelOne",
     "Shell",
-    "Sonata Software",
     "Spinny",
-    "Sun Life",
     "Sun Pharma",
     "Tata 1mg",
     "Tessolve",
@@ -93,8 +90,9 @@
     "Workday",
     "Zendesk",
     "Zetwerk",
-    "Zoom"
+    "Zoom",
+    "Zurich Insurance Group"
   ],
-  "last_notice_utc": "2026-12-06T13:42:12.183135+00:00",
+  "last_notice_utc": "2026-12-06T17:13:31.336353+00:00",
   "official_source_count": 757
 }
