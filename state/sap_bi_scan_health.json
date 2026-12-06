@@ -20,7 +20,9 @@
     "Bristol Myers Squibb",
     "Broadridge",
     "CME Group",
+    "CVS Health",
     "Cadence",
+    "Chegg",
     "Chronosphere",
     "Ciena",
     "Cigna",
@@ -37,6 +39,7 @@
     "Flipkart",
     "Genesys",
     "HSBC",
+    "Hero MotoCorp",
     "Hightouch",
     "IDfy",
     "IQVIA",
@@ -79,6 +82,7 @@
     "Sun Life",
     "Sun Pharma",
     "Tata 1mg",
+    "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
     "TransUnion",
@@ -93,6 +97,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-06T00:50:43.344298+00:00",
+  "last_notice_utc": "2026-12-06T01:05:03.395151+00:00",
   "official_source_count": 757
 }
