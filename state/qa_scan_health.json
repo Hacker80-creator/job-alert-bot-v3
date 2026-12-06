@@ -28,7 +28,6 @@
     "Cigna",
     "Clari",
     "ClearTax",
-    "Cognizant",
     "Cohesity",
     "CoinDCX",
     "Commonwealth Bank of Australia",
@@ -63,7 +62,7 @@
     "NXP Semiconductors",
     "Nasdaq",
     "PhonePe",
-    "Porter",
+    "Pixxel",
     "Postman",
     "Proofpoint",
     "Rackspace Technology",
@@ -75,12 +74,10 @@
     "Sabre",
     "SentinelOne",
     "Shell",
-    "Sonata Software",
     "Spinny",
     "Sun Life",
     "Sun Pharma",
-    "Tata 1mg",
-    "Tessolve",
+    "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
     "TransUnion",
@@ -94,6 +91,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-06T17:13:11.018717+00:00",
+  "last_notice_utc": "2026-12-06T22:10:36.565723+00:00",
   "official_source_count": 757
 }
