@@ -43,9 +43,7 @@
     "Intel",
     "Iterable",
     "KLA",
-    "LG Soft India",
     "LSEG",
-    "LeadSquared",
     "Levi Strauss & Co.",
     "Logitech",
     "MUFG",
@@ -59,7 +57,6 @@
     "NXP Semiconductors",
     "Nasdaq",
     "PhonePe",
-    "Porter",
     "Postman",
     "Proofpoint",
     "Rackspace Technology",
@@ -70,7 +67,6 @@
     "Sabre",
     "SentinelOne",
     "Shell",
-    "Sun Life",
     "Sun Pharma",
     "The Coca-Cola Company",
     "TheMathCompany",
@@ -86,6 +82,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-06T22:11:23.789169+00:00",
+  "last_notice_utc": "2026-12-07T01:19:15.837415+00:00",
   "official_source_count": 757
 }
