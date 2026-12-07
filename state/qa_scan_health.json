@@ -26,12 +26,13 @@
     "Ciena",
     "Cigna",
     "Clari",
-    "ClearTax",
     "Cognizant",
     "Cohesity",
     "CoinDCX",
     "Commonwealth Bank of Australia",
     "DBS Bank",
+    "Darwinbox",
+    "Digit Insurance",
     "Dr. Reddy\u2019s Laboratories",
     "F5",
     "FedEx",
@@ -44,7 +45,6 @@
     "Intel",
     "Iterable",
     "KLA",
-    "LG Soft India",
     "LSEG",
     "Levi Strauss & Co.",
     "Logitech",
@@ -55,6 +55,7 @@
     "Mavenir",
     "MaxLinear",
     "Medtronic",
+    "Moneyview",
     "Motorola Solutions",
     "NXP Semiconductors",
     "Nasdaq",
@@ -89,6 +90,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-07T03:44:02.940037+00:00",
+  "last_notice_utc": "2026-12-07T03:56:42.537481+00:00",
   "official_source_count": 757
 }
