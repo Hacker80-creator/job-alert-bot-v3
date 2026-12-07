@@ -3,10 +3,10 @@
   "failed_sources": [
     "3M",
     "AB InBev",
+    "ANZ",
     "Affine",
     "Agilent Technologies",
     "Airbus India",
-    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -20,7 +20,6 @@
     "Bristol Myers Squibb",
     "Broadridge",
     "CME Group",
-    "CVS Health",
     "Cadence",
     "Chegg",
     "Chronosphere",
@@ -31,7 +30,6 @@
     "CoinDCX",
     "Commonwealth Bank of Australia",
     "DBS Bank",
-    "Digit Insurance",
     "Dr. Reddy\u2019s Laboratories",
     "F5",
     "FedEx",
@@ -69,7 +67,6 @@
     "Shell",
     "Sun Life",
     "Sun Pharma",
-    "Tessolve",
     "The Coca-Cola Company",
     "Thoughtworks",
     "TransUnion",
@@ -82,6 +79,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-06T21:58:51.026336+00:00",
+  "last_notice_utc": "2026-12-07T01:30:40.313574+00:00",
   "official_source_count": 732
 }
