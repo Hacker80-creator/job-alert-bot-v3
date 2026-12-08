@@ -6,7 +6,6 @@
     "Affine",
     "Agilent Technologies",
     "Airbus India",
-    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -68,10 +67,12 @@
     "Rackspace Technology",
     "Rapido",
     "Raytheon Technologies",
+    "Reckitt",
     "Rockwell Automation",
     "Rupeek",
     "S&P Global",
     "Sabre",
+    "Schaeffler",
     "SentinelOne",
     "Shell",
     "Sonata Software",
@@ -79,6 +80,7 @@
     "Sun Life",
     "Sun Pharma",
     "Tata 1mg",
+    "Tata Motors",
     "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
@@ -93,6 +95,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-08T04:50:51.870717+00:00",
+  "last_notice_utc": "2026-12-08T05:34:42.856789+00:00",
   "official_source_count": 757
 }
