@@ -6,7 +6,6 @@
     "Affine",
     "Agilent Technologies",
     "Airbus India",
-    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -33,6 +32,8 @@
     "CoinDCX",
     "Commonwealth Bank of Australia",
     "DBS Bank",
+    "Darwinbox",
+    "Digit Insurance",
     "Dr. Reddy\u2019s Laboratories",
     "F5",
     "FedEx",
@@ -44,6 +45,7 @@
     "Intel",
     "Iterable",
     "KLA",
+    "LG Soft India",
     "LSEG",
     "LeadSquared",
     "Levi Strauss & Co.",
@@ -59,6 +61,7 @@
     "Motorola Solutions",
     "NXP Semiconductors",
     "Nasdaq",
+    "Pegasystems",
     "PhonePe",
     "Pixxel",
     "Porter",
@@ -82,7 +85,6 @@
     "TheMathCompany",
     "Thoughtworks",
     "TransUnion",
-    "Tricentis",
     "Udemy",
     "Valeo",
     "Waters Corporation",
@@ -92,6 +94,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-08T04:52:23.762908+00:00",
+  "last_notice_utc": "2026-12-08T11:59:54.076641+00:00",
   "official_source_count": 757
 }
