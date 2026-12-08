@@ -6,7 +6,6 @@
     "Affine",
     "Agilent Technologies",
     "Airbus India",
-    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -16,13 +15,12 @@
     "Automation Anywhere",
     "Bayer",
     "Bentley Systems",
-    "Birlasoft",
     "Blackhawk Network",
     "Bristol Myers Squibb",
     "Broadridge",
     "CME Group",
-    "CVS Health",
     "Cadence",
+    "Chegg",
     "Chronosphere",
     "Ciena",
     "Cigna",
@@ -76,7 +74,6 @@
     "Spinny",
     "Sun Life",
     "Sun Pharma",
-    "Syngene International",
     "Tata 1mg",
     "The Coca-Cola Company",
     "Thoughtworks",
@@ -88,9 +85,8 @@
     "Workday",
     "Zendesk",
     "Zetwerk",
-    "Zoom",
-    "eBay"
+    "Zoom"
   ],
-  "last_notice_utc": "2026-12-08T04:51:39.059397+00:00",
+  "last_notice_utc": "2026-12-08T05:09:21.477237+00:00",
   "official_source_count": 732
 }
