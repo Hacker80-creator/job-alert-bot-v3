@@ -27,6 +27,7 @@
     "Ciena",
     "Cigna",
     "Clari",
+    "ClearTax",
     "Cohesity",
     "CoinDCX",
     "Commonwealth Bank of Australia",
@@ -41,7 +42,6 @@
     "Illumina",
     "Intel",
     "Iterable",
-    "JPMorgan Chase",
     "KLA",
     "LSEG",
     "Levi Strauss & Co.",
@@ -67,11 +67,11 @@
     "Sabre",
     "SentinelOne",
     "Shell",
+    "Spinny",
     "Sun Life",
     "Sun Pharma",
     "The Coca-Cola Company",
     "Thoughtworks",
-    "TransUnion",
     "Udemy",
     "Valeo",
     "Waters Corporation",
@@ -81,6 +81,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-09T04:54:15.772021+00:00",
+  "last_notice_utc": "2026-12-09T12:59:38.858708+00:00",
   "official_source_count": 732
 }
