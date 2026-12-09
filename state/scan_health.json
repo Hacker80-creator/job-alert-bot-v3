@@ -41,6 +41,7 @@
     "Illumina",
     "Intel",
     "Iterable",
+    "JPMorgan Chase",
     "KLA",
     "LSEG",
     "Levi Strauss & Co.",
@@ -52,7 +53,6 @@
     "Mavenir",
     "MaxLinear",
     "Medtronic",
-    "Moneyview",
     "Motorola Solutions",
     "NXP Semiconductors",
     "Nasdaq",
@@ -81,6 +81,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-09T00:23:40.901119+00:00",
+  "last_notice_utc": "2026-12-09T04:54:15.772021+00:00",
   "official_source_count": 732
 }
