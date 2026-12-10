@@ -29,8 +29,11 @@
     "Clari",
     "Cohesity",
     "CoinDCX",
+    "CommScope",
     "Commonwealth Bank of Australia",
     "DBS Bank",
+    "Darwinbox",
+    "Digit Insurance",
     "Dr. Reddy\u2019s Laboratories",
     "F5",
     "FedEx",
@@ -45,7 +48,6 @@
     "LSEG",
     "Levi Strauss & Co.",
     "Logitech",
-    "Lupin",
     "MUFG",
     "Marlabs",
     "Marqeta",
@@ -81,6 +83,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-09T20:52:05.473354+00:00",
+  "last_notice_utc": "2026-12-10T04:25:29.851307+00:00",
   "official_source_count": 732
 }
