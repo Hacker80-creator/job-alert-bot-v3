@@ -14,6 +14,7 @@
     "Atomicwork",
     "Autodesk",
     "Automation Anywhere",
+    "Baxter",
     "Bayer",
     "Bentley Systems",
     "Blackhawk Network",
@@ -22,6 +23,7 @@
     "CME Group",
     "CVS Health",
     "Cadence",
+    "Cargill",
     "Chegg",
     "Chronosphere",
     "Ciena",
@@ -58,11 +60,9 @@
     "NXP Semiconductors",
     "Nasdaq",
     "PhonePe",
-    "Pixxel",
     "Postman",
     "Proofpoint",
     "Rackspace Technology",
-    "Raytheon Technologies",
     "Rockwell Automation",
     "Rupeek",
     "S&P Global",
@@ -84,6 +84,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-09T21:50:23.150247+00:00",
+  "last_notice_utc": "2026-12-10T04:25:30.461003+00:00",
   "official_source_count": 757
 }
