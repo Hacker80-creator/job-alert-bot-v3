@@ -2,8 +2,6 @@
   "allowlist_count": 988,
   "failed_sources": [
     "3M",
-    "AB InBev",
-    "Affine",
     "Agilent Technologies",
     "Airbus India",
     "Ameriprise Financial",
@@ -31,8 +29,8 @@
     "CoinDCX",
     "Commonwealth Bank of Australia",
     "DBS Bank",
+    "Darwinbox",
     "Dr. Reddy\u2019s Laboratories",
-    "Dream11",
     "F5",
     "FedEx",
     "Genesys",
@@ -54,6 +52,7 @@
     "Mavenir",
     "MaxLinear",
     "Medtronic",
+    "Moneyview",
     "Motorola Solutions",
     "NXP Semiconductors",
     "Nasdaq",
@@ -61,7 +60,6 @@
     "Postman",
     "Proofpoint",
     "Rackspace Technology",
-    "Raytheon Technologies",
     "Rockwell Automation",
     "Rupeek",
     "S&P Global",
@@ -81,9 +79,8 @@
     "Weights & Biases",
     "Workday",
     "Zendesk",
-    "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-10T10:57:00.972917+00:00",
+  "last_notice_utc": "2026-12-10T20:18:28.181823+00:00",
   "official_source_count": 757
 }
