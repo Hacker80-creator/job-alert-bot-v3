@@ -27,7 +27,6 @@
     "Ciena",
     "Cigna",
     "Clari",
-    "ClearTax",
     "Coforge",
     "Cognizant",
     "Cohesity",
@@ -41,11 +40,9 @@
     "Dr. Reddy\u2019s Laboratories",
     "F5",
     "FedEx",
-    "Fidelity Investments",
     "Genesys",
     "GreyOrange",
     "HSBC",
-    "Hero MotoCorp",
     "Hightouch",
     "IBM",
     "IQVIA",
@@ -113,6 +110,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-12T18:46:57.364584+00:00",
+  "last_notice_utc": "2026-12-12T20:47:06.884372+00:00",
   "official_source_count": 757
 }
