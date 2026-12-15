@@ -2,10 +2,9 @@
   "allowlist_count": 988,
   "failed_sources": [
     "3M",
-    "AB InBev",
-    "Affine",
     "Agilent Technologies",
     "Airbus India",
+    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -26,8 +25,8 @@
     "Chronosphere",
     "Ciena",
     "Cigna",
-    "Cipla",
     "Clari",
+    "Cognizant",
     "Cohesity",
     "CoinDCX",
     "Commonwealth Bank of Australia",
@@ -70,6 +69,7 @@
     "Shell",
     "Sun Life",
     "Sun Pharma",
+    "Syngene International",
     "The Coca-Cola Company",
     "Thoughtworks",
     "TransUnion",
@@ -80,9 +80,8 @@
     "Weights & Biases",
     "Workday",
     "Zendesk",
-    "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-14T14:17:14.401608+00:00",
+  "last_notice_utc": "2026-12-15T08:06:32.591267+00:00",
   "official_source_count": 757
 }
