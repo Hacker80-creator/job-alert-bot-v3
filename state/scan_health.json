@@ -6,7 +6,6 @@
     "Affine",
     "Agilent Technologies",
     "Airbus India",
-    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -21,6 +20,7 @@
     "Bristol Myers Squibb",
     "Broadridge",
     "CME Group",
+    "CVS Health",
     "Cadence",
     "Chegg",
     "Chronosphere",
@@ -42,6 +42,7 @@
     "Illumina",
     "Intel",
     "Iterable",
+    "JPMorgan Chase",
     "KLA",
     "LSEG",
     "Levi Strauss & Co.",
@@ -70,8 +71,6 @@
     "Shell",
     "Sun Life",
     "Sun Pharma",
-    "Tata 1mg",
-    "Tessolve",
     "The Coca-Cola Company",
     "Thoughtworks",
     "TransUnion",
@@ -84,6 +83,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-16T19:48:11.572824+00:00",
+  "last_notice_utc": "2026-12-16T22:35:47.455966+00:00",
   "official_source_count": 732
 }
