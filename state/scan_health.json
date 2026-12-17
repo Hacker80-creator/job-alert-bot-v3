@@ -20,7 +20,6 @@
     "Bristol Myers Squibb",
     "Broadridge",
     "CME Group",
-    "CVS Health",
     "Cadence",
     "Chegg",
     "Chronosphere",
@@ -36,6 +35,7 @@
     "FedEx",
     "Genesys",
     "HSBC",
+    "Hero MotoCorp",
     "Hightouch",
     "IBM",
     "IQVIA",
@@ -83,6 +83,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-17T05:52:14.282332+00:00",
+  "last_notice_utc": "2026-12-17T09:01:25.178716+00:00",
   "official_source_count": 732
 }
