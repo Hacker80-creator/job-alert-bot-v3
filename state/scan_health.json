@@ -6,6 +6,7 @@
     "Affine",
     "Agilent Technologies",
     "Airbus India",
+    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -19,8 +20,6 @@
     "Blackhawk Network",
     "Bristol Myers Squibb",
     "Broadridge",
-    "CME Group",
-    "CVS Health",
     "Cadence",
     "Chegg",
     "Chronosphere",
@@ -58,6 +57,7 @@
     "NXP Semiconductors",
     "Nasdaq",
     "PhonePe",
+    "Porter",
     "Postman",
     "Proofpoint",
     "Rackspace Technology",
@@ -83,6 +83,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-16T22:35:47.455966+00:00",
+  "last_notice_utc": "2026-12-17T00:08:38.764019+00:00",
   "official_source_count": 732
 }
