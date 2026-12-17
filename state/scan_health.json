@@ -20,7 +20,6 @@
     "Blackhawk Network",
     "Bristol Myers Squibb",
     "Broadridge",
-    "CME Group",
     "CVS Health",
     "Cadence",
     "Chegg",
@@ -47,6 +46,7 @@
     "JPMorgan Chase",
     "KLA",
     "LSEG",
+    "Lazada",
     "LeadSquared",
     "Levi Strauss & Co.",
     "Logitech",
@@ -69,7 +69,6 @@
     "Proofpoint",
     "Rackspace Technology",
     "Rapido",
-    "Raytheon Technologies",
     "Rockwell Automation",
     "Rupeek",
     "S&P Global",
@@ -95,6 +94,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-17T13:03:09.170353+00:00",
+  "last_notice_utc": "2026-12-17T15:37:51.845805+00:00",
   "official_source_count": 732
 }
