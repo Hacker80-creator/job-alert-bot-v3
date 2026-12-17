@@ -6,6 +6,7 @@
     "Affine",
     "Agilent Technologies",
     "Airbus India",
+    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -31,7 +32,6 @@
     "CoinDCX",
     "Commonwealth Bank of Australia",
     "DBS Bank",
-    "Dell Technologies",
     "Dr. Reddy\u2019s Laboratories",
     "F5",
     "FedEx",
@@ -58,6 +58,7 @@
     "Motorola Solutions",
     "NXP Semiconductors",
     "Nasdaq",
+    "NetApp",
     "PhonePe",
     "Postman",
     "Proofpoint",
@@ -85,6 +86,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-16T23:24:39.141074+00:00",
+  "last_notice_utc": "2026-12-17T02:08:51.908391+00:00",
   "official_source_count": 757
 }
