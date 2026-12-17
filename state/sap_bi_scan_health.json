@@ -6,7 +6,6 @@
     "Affine",
     "Agilent Technologies",
     "Airbus India",
-    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -20,7 +19,6 @@
     "Blackhawk Network",
     "Bristol Myers Squibb",
     "Broadridge",
-    "CVS Health",
     "Cadence",
     "Chegg",
     "Chronosphere",
@@ -45,7 +43,6 @@
     "Iterable",
     "JPMorgan Chase",
     "KLA",
-    "LG Soft India",
     "LSEG",
     "LeadSquared",
     "Levi Strauss & Co.",
@@ -80,7 +77,6 @@
     "The Coca-Cola Company",
     "Thoughtworks",
     "TransUnion",
-    "Tricentis",
     "Udemy",
     "Valeo",
     "Waters Corporation",
@@ -88,8 +84,9 @@
     "Workday",
     "Zendesk",
     "Zetwerk",
-    "Zoom"
+    "Zoom",
+    "Zurich Insurance Group"
   ],
-  "last_notice_utc": "2026-12-17T09:02:27.020942+00:00",
+  "last_notice_utc": "2026-12-17T09:48:34.569449+00:00",
   "official_source_count": 757
 }
