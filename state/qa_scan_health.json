@@ -3,6 +3,7 @@
   "failed_sources": [
     "3M",
     "AB InBev",
+    "Acer",
     "Affine",
     "Agilent Technologies",
     "Airbus India",
@@ -28,6 +29,8 @@
     "Ciena",
     "Cigna",
     "Clari",
+    "ClearTax",
+    "Cognizant",
     "Cohesity",
     "CoinDCX",
     "Commonwealth Bank of Australia",
@@ -58,11 +61,11 @@
     "Motorola Solutions",
     "NXP Semiconductors",
     "Nasdaq",
-    "NetApp",
     "PhonePe",
     "Postman",
     "Proofpoint",
     "Rackspace Technology",
+    "Rapido",
     "Raytheon Technologies",
     "Rockwell Automation",
     "Rupeek",
@@ -73,6 +76,7 @@
     "Shell",
     "Sun Life",
     "Sun Pharma",
+    "Tessolve",
     "The Coca-Cola Company",
     "Thoughtworks",
     "TransUnion",
@@ -86,6 +90,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-17T02:08:51.908391+00:00",
+  "last_notice_utc": "2026-12-17T06:03:32.446056+00:00",
   "official_source_count": 757
 }
