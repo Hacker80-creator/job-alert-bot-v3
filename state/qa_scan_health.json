@@ -38,11 +38,13 @@
     "Commonwealth Bank of Australia",
     "Costco Wholesale",
     "DBS Bank",
+    "Darwinbox",
     "Digit Insurance",
     "DocuSign",
     "Dr. Reddy\u2019s Laboratories",
     "Epsilon",
     "Expleo",
+    "Extreme Networks",
     "F5",
     "FedEx",
     "Gallagher",
@@ -59,6 +61,7 @@
     "JPMorgan Chase",
     "KLA",
     "Keysight Technologies",
+    "LG Soft India",
     "LSEG",
     "LeadSquared",
     "Levi Strauss & Co.",
@@ -112,6 +115,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-18T05:38:53.555807+00:00",
+  "last_notice_utc": "2026-12-18T06:07:22.144852+00:00",
   "official_source_count": 757
 }
