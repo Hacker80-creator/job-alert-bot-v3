@@ -2,10 +2,7 @@
   "allowlist_count": 988,
   "failed_sources": [
     "3M",
-    "AB InBev",
     "AMD",
-    "ANZ",
-    "Affine",
     "Agilent Technologies",
     "Airbus India",
     "Amadeus",
@@ -103,7 +100,6 @@
     "The Coca-Cola Company",
     "Thoughtworks",
     "TransUnion",
-    "Tricentis",
     "Udemy",
     "Valeo",
     "Waters Corporation",
@@ -111,9 +107,8 @@
     "Workday",
     "ZS Associates",
     "Zendesk",
-    "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-19T05:27:21.917042+00:00",
+  "last_notice_utc": "2026-12-19T05:55:49.991170+00:00",
   "official_source_count": 757
 }
