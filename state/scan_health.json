@@ -54,7 +54,6 @@
     "Intel",
     "Intercontinental Exchange",
     "Iterable",
-    "JPMorgan Chase",
     "KLA",
     "Keysight Technologies",
     "LSEG",
@@ -96,7 +95,6 @@
     "Sun Life",
     "Sun Pharma",
     "Tata 1mg",
-    "Tessolve",
     "The Coca-Cola Company",
     "Thoughtworks",
     "TransUnion",
@@ -110,6 +108,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-19T05:12:48.564659+00:00",
+  "last_notice_utc": "2026-12-19T08:01:26.675342+00:00",
   "official_source_count": 732
 }
