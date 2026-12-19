@@ -24,7 +24,6 @@
     "Bristol Myers Squibb",
     "Broadridge",
     "CME Group",
-    "CVS Health",
     "Cadence",
     "Chegg",
     "Chronosphere",
@@ -38,9 +37,9 @@
     "Commonwealth Bank of Australia",
     "Costco Wholesale",
     "DBS Bank",
-    "DP World",
     "DocuSign",
     "Dr. Reddy\u2019s Laboratories",
+    "Edwards Lifesciences",
     "Epsilon",
     "Expleo",
     "F5",
@@ -98,7 +97,6 @@
     "Sun Life",
     "Sun Pharma",
     "Tata 1mg",
-    "The Coca-Cola Company",
     "Thoughtworks",
     "TransUnion",
     "Tricentis",
@@ -112,6 +110,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-19T00:33:18.732947+00:00",
+  "last_notice_utc": "2026-12-19T05:28:44.606159+00:00",
   "official_source_count": 757
 }
