@@ -36,7 +36,6 @@
     "Commonwealth Bank of Australia",
     "Costco Wholesale",
     "DBS Bank",
-    "Digit Insurance",
     "DocuSign",
     "Dr. Reddy\u2019s Laboratories",
     "Epsilon",
@@ -55,7 +54,6 @@
     "Iterable",
     "KLA",
     "Keysight Technologies",
-    "LG Soft India",
     "LSEG",
     "LeadSquared",
     "Levi Strauss & Co.",
@@ -81,6 +79,7 @@
     "Proofpoint",
     "Rackspace Technology",
     "Rapido",
+    "Raytheon Technologies",
     "Rockwell Automation",
     "Rupeek",
     "S&P Global",
@@ -93,7 +92,9 @@
     "Spinny",
     "Sun Life",
     "Sun Pharma",
+    "Syngene International",
     "Tata 1mg",
+    "Tessolve",
     "The Coca-Cola Company",
     "Thoughtworks",
     "TransUnion",
@@ -107,6 +108,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-19T17:10:25.724211+00:00",
+  "last_notice_utc": "2026-12-19T20:54:45.139323+00:00",
   "official_source_count": 732
 }
