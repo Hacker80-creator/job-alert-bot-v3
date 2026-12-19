@@ -8,6 +8,7 @@
     "Affine",
     "Agilent Technologies",
     "Airbus India",
+    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -38,7 +39,6 @@
     "Commonwealth Bank of Australia",
     "Costco Wholesale",
     "DBS Bank",
-    "Digit Insurance",
     "DocuSign",
     "Dr. Reddy\u2019s Laboratories",
     "Epsilon",
@@ -99,6 +99,7 @@
     "Sun Life",
     "Sun Pharma",
     "Tata 1mg",
+    "Tessolve",
     "The Coca-Cola Company",
     "Thoughtworks",
     "TransUnion",
@@ -113,6 +114,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-19T02:20:13.028624+00:00",
+  "last_notice_utc": "2026-12-19T05:27:21.917042+00:00",
   "official_source_count": 757
 }
