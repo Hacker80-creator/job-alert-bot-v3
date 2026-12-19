@@ -3,7 +3,6 @@
   "failed_sources": [
     "3M",
     "AB InBev",
-    "ACI Worldwide",
     "AMD",
     "Affine",
     "Agilent Technologies",
@@ -24,6 +23,7 @@
     "Bristol Myers Squibb",
     "Broadridge",
     "CME Group",
+    "CVS Health",
     "Cadence",
     "Chegg",
     "Chronosphere",
@@ -31,11 +31,14 @@
     "Cigna",
     "Clari",
     "ClearTax",
+    "Cognizant",
     "Cohesity",
     "CoinDCX",
     "Commonwealth Bank of Australia",
     "Costco Wholesale",
     "DBS Bank",
+    "Darwinbox",
+    "Digit Insurance",
     "DocuSign",
     "Dr. Reddy\u2019s Laboratories",
     "Epsilon",
@@ -71,6 +74,7 @@
     "Motorola Solutions",
     "NXP Semiconductors",
     "Nasdaq",
+    "Niramai",
     "Novartis",
     "PepsiCo",
     "PhonePe",
@@ -110,6 +114,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-19T12:21:57.617984+00:00",
+  "last_notice_utc": "2026-12-19T12:57:53.533261+00:00",
   "official_source_count": 757
 }
