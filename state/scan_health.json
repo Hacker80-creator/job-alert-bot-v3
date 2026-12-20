@@ -7,6 +7,7 @@
     "Affine",
     "Agilent Technologies",
     "Airbus India",
+    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -96,6 +97,7 @@
     "Sun Life",
     "Sun Pharma",
     "Tata 1mg",
+    "Tessolve",
     "The Coca-Cola Company",
     "Thoughtworks",
     "TransUnion",
@@ -107,9 +109,8 @@
     "ZS Associates",
     "Zendesk",
     "Zetwerk",
-    "Zoom",
-    "Zurich Insurance Group"
+    "Zoom"
   ],
-  "last_notice_utc": "2026-12-20T01:04:46.830693+00:00",
+  "last_notice_utc": "2026-12-20T06:05:30.895004+00:00",
   "official_source_count": 732
 }
