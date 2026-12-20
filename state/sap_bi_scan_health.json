@@ -7,6 +7,7 @@
     "Affine",
     "Agilent Technologies",
     "Airbus India",
+    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -25,7 +26,6 @@
     "CME Group",
     "CVS Health",
     "Cadence",
-    "Carrier",
     "Chegg",
     "Chronosphere",
     "Ciena",
@@ -114,6 +114,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-20T16:17:53.780306+00:00",
+  "last_notice_utc": "2026-12-20T19:11:17.474950+00:00",
   "official_source_count": 757
 }
