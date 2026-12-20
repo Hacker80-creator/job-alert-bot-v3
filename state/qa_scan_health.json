@@ -58,7 +58,6 @@
     "Iterable",
     "KLA",
     "Keysight Technologies",
-    "LG Soft India",
     "LSEG",
     "LeadSquared",
     "Levi Strauss & Co.",
@@ -74,6 +73,7 @@
     "Motorola Solutions",
     "NXP Semiconductors",
     "Nasdaq",
+    "Niramai",
     "Novartis",
     "PepsiCo",
     "PhonePe",
@@ -98,7 +98,6 @@
     "Sun Life",
     "Sun Pharma",
     "Tata 1mg",
-    "Tessolve",
     "The Coca-Cola Company",
     "Thoughtworks",
     "TransUnion",
@@ -113,6 +112,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-20T19:02:06.144833+00:00",
+  "last_notice_utc": "2026-12-20T22:18:21.588237+00:00",
   "official_source_count": 757
 }
