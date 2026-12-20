@@ -7,6 +7,7 @@
     "Affine",
     "Agilent Technologies",
     "Airbus India",
+    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -22,7 +23,6 @@
     "Booking.com",
     "Bristol Myers Squibb",
     "Broadridge",
-    "CME Group",
     "CVS Health",
     "Cadence",
     "Chegg",
@@ -37,6 +37,7 @@
     "Commonwealth Bank of Australia",
     "Costco Wholesale",
     "DBS Bank",
+    "Darwinbox",
     "DocuSign",
     "Dr. Reddy\u2019s Laboratories",
     "Epsilon",
@@ -46,6 +47,7 @@
     "Gallagher",
     "Genesys",
     "GitHub",
+    "GoKwik",
     "HSBC",
     "Hightouch",
     "IBM",
@@ -71,6 +73,7 @@
     "Motorola Solutions",
     "NXP Semiconductors",
     "Nasdaq",
+    "Niramai",
     "Novartis",
     "PepsiCo",
     "PhonePe",
@@ -109,6 +112,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-20T02:16:49.368811+00:00",
+  "last_notice_utc": "2026-12-20T05:50:42.309271+00:00",
   "official_source_count": 757
 }
