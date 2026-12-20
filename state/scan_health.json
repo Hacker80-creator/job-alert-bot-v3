@@ -23,6 +23,8 @@
     "Booking.com",
     "Bristol Myers Squibb",
     "Broadridge",
+    "CME Group",
+    "CVS Health",
     "Cadence",
     "Chegg",
     "Chronosphere",
@@ -36,8 +38,6 @@
     "Costco Wholesale",
     "DBS Bank",
     "Darwinbox",
-    "Dell Technologies",
-    "Digit Insurance",
     "DocuSign",
     "Dr. Reddy\u2019s Laboratories",
     "Epsilon",
@@ -95,7 +95,7 @@
     "Sun Life",
     "Sun Pharma",
     "Tata 1mg",
-    "The Coca-Cola Company",
+    "Tessolve",
     "Thoughtworks",
     "TransUnion",
     "Udemy",
@@ -108,6 +108,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-20T08:11:38.523096+00:00",
+  "last_notice_utc": "2026-12-20T13:19:04.283544+00:00",
   "official_source_count": 732
 }
