@@ -48,6 +48,7 @@
     "Genesys",
     "GitHub",
     "HSBC",
+    "Hero MotoCorp",
     "Hightouch",
     "IBM",
     "IQVIA",
@@ -96,7 +97,6 @@
     "Sun Life",
     "Sun Pharma",
     "Tata 1mg",
-    "Tessolve",
     "The Coca-Cola Company",
     "Thoughtworks",
     "TransUnion",
@@ -111,6 +111,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-20T02:02:06.589697+00:00",
+  "last_notice_utc": "2026-12-20T06:06:39.789609+00:00",
   "official_source_count": 757
 }
