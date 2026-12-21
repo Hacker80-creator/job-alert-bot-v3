@@ -30,7 +30,6 @@
     "Chronosphere",
     "Ciena",
     "Cigna",
-    "Cipla",
     "Clari",
     "ClearTax",
     "Cognizant",
@@ -39,6 +38,8 @@
     "Commonwealth Bank of Australia",
     "Costco Wholesale",
     "DBS Bank",
+    "Darwinbox",
+    "Digit Insurance",
     "DocuSign",
     "Dr. Reddy\u2019s Laboratories",
     "Epsilon",
@@ -96,6 +97,7 @@
     "Spinny",
     "Sun Life",
     "Sun Pharma",
+    "TCS",
     "Tata 1mg",
     "The Coca-Cola Company",
     "Thoughtworks",
@@ -111,6 +113,6 @@
     "Zetwerk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-21T17:02:59.355836+00:00",
+  "last_notice_utc": "2026-12-21T23:28:47.277804+00:00",
   "official_source_count": 757
 }
