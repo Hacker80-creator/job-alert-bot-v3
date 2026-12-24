@@ -37,7 +37,6 @@
     "Coursera",
     "DBS Bank",
     "Darwinbox",
-    "Digit Insurance",
     "DocuSign",
     "Epsilon",
     "F5",
@@ -53,14 +52,12 @@
     "IBM",
     "IQVIA",
     "Illumina",
-    "Infineon Technologies",
     "Intel",
     "Intercontinental Exchange",
     "Iterable",
     "JPMorgan Chase",
     "KLA",
     "Keysight Technologies",
-    "LG Soft India",
     "LSEG",
     "LeadSquared",
     "Levi Strauss & Co.",
@@ -100,7 +97,6 @@
     "Sun Life",
     "Sun Pharma",
     "Tata 1mg",
-    "Tessolve",
     "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
@@ -114,6 +110,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-24T17:26:08.520171+00:00",
+  "last_notice_utc": "2026-12-24T21:44:09.576270+00:00",
   "official_source_count": 732
 }
