@@ -5,7 +5,6 @@
     "AMD",
     "Agilent Technologies",
     "Airbus India",
-    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -58,7 +57,6 @@
     "JPMorgan Chase",
     "KLA",
     "Keysight Technologies",
-    "LG Soft India",
     "LSEG",
     "LeadSquared",
     "Levi Strauss & Co.",
@@ -98,12 +96,10 @@
     "Sun Life",
     "Sun Pharma",
     "Tata 1mg",
-    "Tessolve",
     "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
     "TransUnion",
-    "Tricentis",
     "Udemy",
     "Valeo",
     "Waters Corporation",
@@ -113,6 +109,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-25T20:13:30.979291+00:00",
+  "last_notice_utc": "2026-12-25T21:47:25.292828+00:00",
   "official_source_count": 757
 }
