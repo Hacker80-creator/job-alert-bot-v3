@@ -5,6 +5,7 @@
     "AMD",
     "Agilent Technologies",
     "Airbus India",
+    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -27,7 +28,6 @@
     "Chronosphere",
     "Ciena",
     "Cigna",
-    "Cipla",
     "Clari",
     "ClearTax",
     "Cohesity",
@@ -36,7 +36,6 @@
     "Costco Wholesale",
     "Coursera",
     "DBS Bank",
-    "Digit Insurance",
     "DocuSign",
     "Epsilon",
     "Expleo",
@@ -59,7 +58,6 @@
     "JPMorgan Chase",
     "KLA",
     "Keysight Technologies",
-    "LG Soft India",
     "LSEG",
     "LeadSquared",
     "Levi Strauss & Co.",
@@ -99,7 +97,6 @@
     "Sun Life",
     "Sun Pharma",
     "Tata 1mg",
-    "Tessolve",
     "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
@@ -113,6 +110,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-25T14:02:25.461164+00:00",
+  "last_notice_utc": "2026-12-25T16:26:42.457826+00:00",
   "official_source_count": 757
 }
