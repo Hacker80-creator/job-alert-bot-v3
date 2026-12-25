@@ -3,7 +3,6 @@
   "failed_sources": [
     "3M",
     "AMD",
-    "Acer",
     "Agilent Technologies",
     "Airbus India",
     "Amadeus",
@@ -37,8 +36,6 @@
     "Costco Wholesale",
     "Coursera",
     "DBS Bank",
-    "Darwinbox",
-    "Digit Insurance",
     "DocuSign",
     "Epsilon",
     "F5",
@@ -100,7 +97,6 @@
     "Sun Pharma",
     "Tata 1mg",
     "Tessolve",
-    "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
     "TransUnion",
@@ -113,6 +109,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-25T13:47:23.670249+00:00",
+  "last_notice_utc": "2026-12-25T16:04:36.605499+00:00",
   "official_source_count": 732
 }
