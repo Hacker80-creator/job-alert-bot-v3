@@ -35,8 +35,8 @@
     "Costco Wholesale",
     "Coursera",
     "DBS Bank",
-    "Darwinbox",
     "DocuSign",
+    "Dr. Reddy\u2019s Laboratories",
     "Epsilon",
     "F5",
     "FedEx",
@@ -57,6 +57,7 @@
     "JPMorgan Chase",
     "KLA",
     "Keysight Technologies",
+    "LG Soft India",
     "LSEG",
     "LeadSquared",
     "Levi Strauss & Co.",
@@ -80,7 +81,6 @@
     "Postman",
     "Principal Financial Group",
     "Proofpoint",
-    "Qualcomm",
     "Rackspace Technology",
     "Rapido",
     "Raytheon Technologies",
@@ -110,6 +110,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-25T19:59:02.044390+00:00",
+  "last_notice_utc": "2026-12-25T22:24:14.590363+00:00",
   "official_source_count": 732
 }
