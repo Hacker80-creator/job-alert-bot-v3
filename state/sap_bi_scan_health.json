@@ -28,7 +28,6 @@
     "Chronosphere",
     "Ciena",
     "Cigna",
-    "Cipla",
     "Clari",
     "ClearTax",
     "Cohesity",
@@ -61,7 +60,6 @@
     "JPMorgan Chase",
     "KLA",
     "Keysight Technologies",
-    "LG Soft India",
     "LSEG",
     "LeadSquared",
     "Levi Strauss & Co.",
@@ -106,7 +104,6 @@
     "TheMathCompany",
     "Thoughtworks",
     "TransUnion",
-    "Tricentis",
     "Udemy",
     "Valeo",
     "Waters Corporation",
@@ -116,6 +113,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-26T19:16:24.735502+00:00",
+  "last_notice_utc": "2026-12-26T21:00:26.149289+00:00",
   "official_source_count": 757
 }
