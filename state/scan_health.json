@@ -3,6 +3,7 @@
   "failed_sources": [
     "3M",
     "AMD",
+    "Acer",
     "Agilent Technologies",
     "Airbus India",
     "Amadeus",
@@ -36,6 +37,7 @@
     "Costco Wholesale",
     "Coursera",
     "DBS Bank",
+    "Digit Insurance",
     "DocuSign",
     "Epsilon",
     "F5",
@@ -109,6 +111,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-26T03:05:02.561591+00:00",
+  "last_notice_utc": "2026-12-26T05:55:04.742368+00:00",
   "official_source_count": 732
 }
