@@ -5,6 +5,7 @@
     "AMD",
     "Agilent Technologies",
     "Airbus India",
+    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -21,6 +22,7 @@
     "Bristol Myers Squibb",
     "Broadridge",
     "CME Group",
+    "CVS Health",
     "Cadence",
     "Chegg",
     "Chronosphere",
@@ -35,6 +37,7 @@
     "Coursera",
     "DBS Bank",
     "Darwinbox",
+    "Digit Insurance",
     "DocuSign",
     "Epsilon",
     "F5",
@@ -88,7 +91,6 @@
     "S&P Global",
     "STMicroelectronics",
     "Sabre",
-    "SatSure",
     "Schneider Electric",
     "SentinelOne",
     "Shell",
@@ -97,6 +99,7 @@
     "Sun Life",
     "Sun Pharma",
     "Tata 1mg",
+    "Tessolve",
     "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
@@ -110,6 +113,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-26T17:06:21.804156+00:00",
+  "last_notice_utc": "2026-12-26T19:01:03.604996+00:00",
   "official_source_count": 732
 }
