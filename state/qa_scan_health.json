@@ -5,6 +5,7 @@
     "AMD",
     "Agilent Technologies",
     "Airbus India",
+    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -20,7 +21,6 @@
     "Booking.com",
     "Bristol Myers Squibb",
     "Broadridge",
-    "CME Group",
     "CVS Health",
     "Cadence",
     "Chegg",
@@ -100,6 +100,7 @@
     "TheMathCompany",
     "Thoughtworks",
     "TransUnion",
+    "Tricentis",
     "Udemy",
     "Valeo",
     "Waters Corporation",
@@ -109,6 +110,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-25T21:47:25.292828+00:00",
+  "last_notice_utc": "2026-12-26T00:22:12.410987+00:00",
   "official_source_count": 757
 }
