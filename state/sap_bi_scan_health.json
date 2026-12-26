@@ -28,6 +28,7 @@
     "Chronosphere",
     "Ciena",
     "Cigna",
+    "Cipla",
     "Clari",
     "ClearTax",
     "Cohesity",
@@ -47,7 +48,6 @@
     "Genesys",
     "GitHub",
     "Globant",
-    "GoKwik",
     "HDFC ERGO",
     "HSBC",
     "Hasura",
@@ -102,6 +102,7 @@
     "Sun Pharma",
     "Tata 1mg",
     "Tessolve",
+    "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
     "TransUnion",
@@ -115,6 +116,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-26T17:03:52.165165+00:00",
+  "last_notice_utc": "2026-12-26T19:16:24.735502+00:00",
   "official_source_count": 757
 }
