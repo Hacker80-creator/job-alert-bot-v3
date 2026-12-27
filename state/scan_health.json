@@ -3,7 +3,6 @@
   "failed_sources": [
     "3M",
     "AMD",
-    "ANZ",
     "Agilent Technologies",
     "Airbus India",
     "Amadeus",
@@ -22,7 +21,6 @@
     "Booking.com",
     "Bristol Myers Squibb",
     "Broadridge",
-    "CME Group",
     "CVS Health",
     "Cadence",
     "Chegg",
@@ -37,8 +35,8 @@
     "Costco Wholesale",
     "Coursera",
     "DBS Bank",
+    "Digit Insurance",
     "DocuSign",
-    "Dr. Reddy\u2019s Laboratories",
     "Epsilon",
     "F5",
     "FedEx",
@@ -56,7 +54,6 @@
     "Intel",
     "Intercontinental Exchange",
     "Iterable",
-    "JPMorgan Chase",
     "KLA",
     "Keysight Technologies",
     "LSEG",
@@ -75,7 +72,6 @@
     "NXP Semiconductors",
     "Nasdaq",
     "Novartis",
-    "Oracle",
     "PepsiCo",
     "PhonePe",
     "Pixxel",
@@ -99,7 +95,6 @@
     "Sun Life",
     "Sun Pharma",
     "Tata 1mg",
-    "Tessolve",
     "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
@@ -113,6 +108,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-27T02:13:56.022675+00:00",
+  "last_notice_utc": "2026-12-27T05:45:38.121635+00:00",
   "official_source_count": 732
 }
