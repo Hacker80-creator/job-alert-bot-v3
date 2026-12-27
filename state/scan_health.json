@@ -51,11 +51,11 @@
     "Hasura",
     "Hightouch",
     "IBM",
-    "IQVIA",
     "Illumina",
     "Intel",
     "Intercontinental Exchange",
     "Iterable",
+    "JPMorgan Chase",
     "KLA",
     "Keysight Technologies",
     "LG Soft India",
@@ -90,8 +90,8 @@
     "S&P Global",
     "STMicroelectronics",
     "Sabre",
-    "SatSure",
     "Schneider Electric",
+    "Scrut Automation",
     "SentinelOne",
     "Shell",
     "Sonata Software",
@@ -99,7 +99,6 @@
     "Sun Life",
     "Sun Pharma",
     "Tata 1mg",
-    "Tessolve",
     "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
@@ -113,6 +112,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-27T13:14:54.954136+00:00",
+  "last_notice_utc": "2026-12-27T15:59:03.084726+00:00",
   "official_source_count": 732
 }
