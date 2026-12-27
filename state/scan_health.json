@@ -36,7 +36,6 @@
     "Costco Wholesale",
     "Coursera",
     "DBS Bank",
-    "Darwinbox",
     "Digit Insurance",
     "DocuSign",
     "Epsilon",
@@ -51,6 +50,7 @@
     "Hasura",
     "Hightouch",
     "IBM",
+    "IQVIA",
     "Illumina",
     "Intel",
     "Intercontinental Exchange",
@@ -91,7 +91,6 @@
     "STMicroelectronics",
     "Sabre",
     "Schneider Electric",
-    "Scrut Automation",
     "SentinelOne",
     "Shell",
     "Sonata Software",
@@ -112,6 +111,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-27T15:59:03.084726+00:00",
+  "last_notice_utc": "2026-12-27T19:03:23.119463+00:00",
   "official_source_count": 732
 }
