@@ -19,7 +19,6 @@
     "Bentley Systems",
     "Blackhawk Network",
     "Booking.com",
-    "Boston Scientific",
     "Bristol Myers Squibb",
     "Broadridge",
     "CME Group",
@@ -101,6 +100,7 @@
     "Sun Life",
     "Sun Pharma",
     "Tata 1mg",
+    "Tessolve",
     "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
@@ -114,6 +114,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-27T17:34:34.463566+00:00",
+  "last_notice_utc": "2026-12-27T19:51:10.197285+00:00",
   "official_source_count": 757
 }
