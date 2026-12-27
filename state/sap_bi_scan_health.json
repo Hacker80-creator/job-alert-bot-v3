@@ -5,6 +5,7 @@
     "AMD",
     "Agilent Technologies",
     "Airbus India",
+    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -20,7 +21,6 @@
     "Booking.com",
     "Bristol Myers Squibb",
     "Broadridge",
-    "CME Group",
     "CVS Health",
     "Cadence",
     "Chegg",
@@ -112,6 +112,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-27T00:04:59.593287+00:00",
+  "last_notice_utc": "2026-12-27T00:48:06.048310+00:00",
   "official_source_count": 757
 }
