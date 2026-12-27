@@ -30,15 +30,14 @@
     "Cigna",
     "Clari",
     "ClearTax",
-    "Cognizant",
     "Cohesity",
     "CoinDCX",
     "Commonwealth Bank of Australia",
     "Costco Wholesale",
     "Coursera",
     "DBS Bank",
+    "Digit Insurance",
     "DocuSign",
-    "Dr. Reddy\u2019s Laboratories",
     "Epsilon",
     "Expleo",
     "F5",
@@ -99,6 +98,7 @@
     "Sun Life",
     "Sun Pharma",
     "Tata 1mg",
+    "Tessolve",
     "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
@@ -113,6 +113,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-27T01:02:55.864692+00:00",
+  "last_notice_utc": "2026-12-27T02:06:49.137862+00:00",
   "official_source_count": 757
 }
