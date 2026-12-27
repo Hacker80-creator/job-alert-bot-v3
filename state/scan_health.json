@@ -3,6 +3,7 @@
   "failed_sources": [
     "3M",
     "AMD",
+    "ANZ",
     "Agilent Technologies",
     "Airbus India",
     "Amadeus",
@@ -74,6 +75,7 @@
     "NXP Semiconductors",
     "Nasdaq",
     "Novartis",
+    "Oracle",
     "PepsiCo",
     "PhonePe",
     "Pixxel",
@@ -89,7 +91,6 @@
     "S&P Global",
     "STMicroelectronics",
     "Sabre",
-    "Sanofi",
     "Schneider Electric",
     "SentinelOne",
     "Shell",
@@ -98,6 +99,7 @@
     "Sun Life",
     "Sun Pharma",
     "Tata 1mg",
+    "Tessolve",
     "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
@@ -111,6 +113,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-26T23:50:22.527093+00:00",
+  "last_notice_utc": "2026-12-27T02:13:56.022675+00:00",
   "official_source_count": 732
 }
