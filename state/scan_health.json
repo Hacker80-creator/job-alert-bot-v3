@@ -19,6 +19,7 @@
     "Blackhawk Network",
     "Booking.com",
     "Bristol Myers Squibb",
+    "Broadridge",
     "CME Group",
     "CVS Health",
     "Cadence",
@@ -35,6 +36,7 @@
     "Coursera",
     "DBS Bank",
     "DocuSign",
+    "Dr. Reddy\u2019s Laboratories",
     "Epsilon",
     "F5",
     "FedEx",
@@ -78,7 +80,6 @@
     "Proofpoint",
     "Rackspace Technology",
     "Rapido",
-    "Raytheon Technologies",
     "Rockwell Automation",
     "Rupeek",
     "S&P Global",
@@ -106,6 +107,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-28T16:36:29.596084+00:00",
+  "last_notice_utc": "2026-12-28T16:50:18.912466+00:00",
   "official_source_count": 732
 }
