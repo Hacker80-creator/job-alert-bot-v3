@@ -5,6 +5,7 @@
     "AMD",
     "Agilent Technologies",
     "Airbus India",
+    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -36,6 +37,7 @@
     "Costco Wholesale",
     "Coursera",
     "DBS Bank",
+    "Digit Insurance",
     "DocuSign",
     "Dr. Reddy\u2019s Laboratories",
     "Epsilon",
@@ -56,10 +58,8 @@
     "Intel",
     "Intercontinental Exchange",
     "Iterable",
-    "JPMorgan Chase",
     "KLA",
     "Keysight Technologies",
-    "LG Soft India",
     "LSEG",
     "LeadSquared",
     "Levi Strauss & Co.",
@@ -113,6 +113,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-28T01:08:25.845128+00:00",
+  "last_notice_utc": "2026-12-28T06:20:50.710253+00:00",
   "official_source_count": 757
 }
