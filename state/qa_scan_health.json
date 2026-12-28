@@ -30,7 +30,6 @@
     "Cigna",
     "Clari",
     "ClearTax",
-    "Cognizant",
     "Cohesity",
     "CoinDCX",
     "Commonwealth Bank of Australia",
@@ -38,7 +37,6 @@
     "Coursera",
     "DBS Bank",
     "DocuSign",
-    "Dr. Reddy\u2019s Laboratories",
     "Epsilon",
     "Expleo",
     "F5",
@@ -74,6 +72,7 @@
     "Motorola Solutions",
     "NXP Semiconductors",
     "Nasdaq",
+    "Niramai",
     "Novartis",
     "PepsiCo",
     "PhonePe",
@@ -84,7 +83,6 @@
     "Proofpoint",
     "Rackspace Technology",
     "Rapido",
-    "Raytheon Technologies",
     "Rockwell Automation",
     "Rupeek",
     "S&P Global",
@@ -98,6 +96,7 @@
     "Sun Life",
     "Sun Pharma",
     "Tata 1mg",
+    "Tessolve",
     "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
@@ -112,6 +111,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-28T06:20:27.272709+00:00",
+  "last_notice_utc": "2026-12-28T07:34:56.250320+00:00",
   "official_source_count": 757
 }
