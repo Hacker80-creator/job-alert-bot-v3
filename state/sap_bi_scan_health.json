@@ -21,6 +21,7 @@
     "Booking.com",
     "Bristol Myers Squibb",
     "Broadridge",
+    "CME Group",
     "CVS Health",
     "Cadence",
     "Chegg",
@@ -29,7 +30,6 @@
     "Cigna",
     "Clari",
     "ClearTax",
-    "Cognizant",
     "Cohesity",
     "CoinDCX",
     "Commonwealth Bank of Australia",
@@ -37,8 +37,8 @@
     "Coursera",
     "DBS Bank",
     "Darwinbox",
+    "Digit Insurance",
     "DocuSign",
-    "Dr. Reddy\u2019s Laboratories",
     "Epsilon",
     "Expleo",
     "F5",
@@ -59,6 +59,7 @@
     "Iterable",
     "KLA",
     "Keysight Technologies",
+    "LG Soft India",
     "LSEG",
     "LeadSquared",
     "Levi Strauss & Co.",
@@ -113,6 +114,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-29T13:45:50.982425+00:00",
+  "last_notice_utc": "2026-12-29T16:11:58.090000+00:00",
   "official_source_count": 757
 }
