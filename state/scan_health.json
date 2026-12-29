@@ -36,7 +36,6 @@
     "Costco Wholesale",
     "Coursera",
     "DBS Bank",
-    "Digit Insurance",
     "DocuSign",
     "Dr. Reddy\u2019s Laboratories",
     "Epsilon",
@@ -58,7 +57,6 @@
     "Iterable",
     "KLA",
     "Keysight Technologies",
-    "LG Soft India",
     "LSEG",
     "LeadSquared",
     "Levi Strauss & Co.",
@@ -98,7 +96,7 @@
     "Sun Life",
     "Sun Pharma",
     "Tata 1mg",
-    "Tessolve",
+    "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
     "TransUnion",
@@ -111,6 +109,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-29T21:59:54.781183+00:00",
+  "last_notice_utc": "2026-12-29T23:42:10.109309+00:00",
   "official_source_count": 732
 }
