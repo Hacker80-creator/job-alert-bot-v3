@@ -36,7 +36,6 @@
     "Costco Wholesale",
     "Coursera",
     "DBS Bank",
-    "Digit Insurance",
     "DocuSign",
     "Epsilon",
     "F5",
@@ -49,12 +48,14 @@
     "HSBC",
     "Hightouch",
     "IBM",
+    "IQVIA",
     "Illumina",
     "Intel",
     "Intercontinental Exchange",
     "Iterable",
     "KLA",
     "Keysight Technologies",
+    "LG Soft India",
     "LSEG",
     "LeadSquared",
     "Levi Strauss & Co.",
@@ -107,6 +108,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-29T02:01:00.174598+00:00",
+  "last_notice_utc": "2026-12-29T04:10:49.822702+00:00",
   "official_source_count": 732
 }
