@@ -3,9 +3,9 @@
   "failed_sources": [
     "3M",
     "AMD",
+    "Acko",
     "Agilent Technologies",
     "Airbus India",
-    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -21,7 +21,6 @@
     "Booking.com",
     "Bristol Myers Squibb",
     "Broadridge",
-    "CME Group",
     "CVS Health",
     "Cadence",
     "Chegg",
@@ -37,7 +36,7 @@
     "Costco Wholesale",
     "Coursera",
     "DBS Bank",
-    "Darwinbox",
+    "Digantara",
     "Digit Insurance",
     "DocuSign",
     "Dr. Reddy\u2019s Laboratories",
@@ -76,6 +75,7 @@
     "Motorola Solutions",
     "NXP Semiconductors",
     "Nasdaq",
+    "Niramai",
     "Novartis",
     "PepsiCo",
     "PhonePe",
@@ -115,6 +115,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-29T07:54:28.965529+00:00",
+  "last_notice_utc": "2026-12-29T13:15:19.789019+00:00",
   "official_source_count": 757
 }
