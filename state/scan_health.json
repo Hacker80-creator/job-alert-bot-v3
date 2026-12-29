@@ -37,7 +37,9 @@
     "Coursera",
     "DBS Bank",
     "Darwinbox",
+    "Digit Insurance",
     "DocuSign",
+    "Dr. Reddy\u2019s Laboratories",
     "Epsilon",
     "F5",
     "FedEx",
@@ -73,7 +75,6 @@
     "NXP Semiconductors",
     "Nasdaq",
     "Novartis",
-    "PayPal",
     "PepsiCo",
     "PhonePe",
     "Pixxel",
@@ -89,6 +90,7 @@
     "S&P Global",
     "STMicroelectronics",
     "Sabre",
+    "Schaeffler",
     "Schneider Electric",
     "SentinelOne",
     "Shell",
@@ -111,6 +113,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-29T07:54:46.747847+00:00",
+  "last_notice_utc": "2026-12-29T09:38:29.468403+00:00",
   "official_source_count": 732
 }
