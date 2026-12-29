@@ -21,7 +21,6 @@
     "Booking.com",
     "Bristol Myers Squibb",
     "Broadridge",
-    "CME Group",
     "CVS Health",
     "Cadence",
     "Chegg",
@@ -38,7 +37,6 @@
     "Coursera",
     "DBS Bank",
     "Darwinbox",
-    "Digit Insurance",
     "DocuSign",
     "Dr. Reddy\u2019s Laboratories",
     "Epsilon",
@@ -49,6 +47,7 @@
     "Genesys",
     "GitHub",
     "Globant",
+    "Gnani.ai",
     "HDFC ERGO",
     "HSBC",
     "Hightouch",
@@ -60,7 +59,6 @@
     "Iterable",
     "KLA",
     "Keysight Technologies",
-    "LG Soft India",
     "LSEG",
     "LeadSquared",
     "Levi Strauss & Co.",
@@ -115,6 +113,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-29T13:30:27.122470+00:00",
+  "last_notice_utc": "2026-12-29T13:45:50.982425+00:00",
   "official_source_count": 757
 }
