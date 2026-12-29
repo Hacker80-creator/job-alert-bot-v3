@@ -5,6 +5,7 @@
     "AMD",
     "Agilent Technologies",
     "Airbus India",
+    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -21,6 +22,7 @@
     "Bristol Myers Squibb",
     "Broadridge",
     "CME Group",
+    "CVS Health",
     "Cadence",
     "Chegg",
     "Chronosphere",
@@ -35,8 +37,6 @@
     "Costco Wholesale",
     "Coursera",
     "DBS Bank",
-    "Darwinbox",
-    "Digit Insurance",
     "DocuSign",
     "Dr. Reddy\u2019s Laboratories",
     "Epsilon",
@@ -102,6 +102,7 @@
     "TheMathCompany",
     "Thoughtworks",
     "TransUnion",
+    "Tricentis",
     "Udemy",
     "Valeo",
     "Waters Corporation",
@@ -111,6 +112,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-29T22:00:10.138690+00:00",
+  "last_notice_utc": "2026-12-29T22:15:09.621215+00:00",
   "official_source_count": 757
 }
