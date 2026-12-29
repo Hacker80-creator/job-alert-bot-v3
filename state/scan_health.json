@@ -36,6 +36,7 @@
     "Costco Wholesale",
     "Coursera",
     "DBS Bank",
+    "Darwinbox",
     "DocuSign",
     "Epsilon",
     "F5",
@@ -72,6 +73,7 @@
     "NXP Semiconductors",
     "Nasdaq",
     "Novartis",
+    "PayPal",
     "PepsiCo",
     "PhonePe",
     "Pixxel",
@@ -95,6 +97,7 @@
     "Sun Life",
     "Sun Pharma",
     "Tata 1mg",
+    "Tessolve",
     "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
@@ -108,6 +111,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-29T04:10:49.822702+00:00",
+  "last_notice_utc": "2026-12-29T07:54:46.747847+00:00",
   "official_source_count": 732
 }
