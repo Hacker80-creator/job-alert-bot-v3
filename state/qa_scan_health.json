@@ -21,12 +21,12 @@
     "Bristol Myers Squibb",
     "Broadridge",
     "CME Group",
+    "CVS Health",
     "Cadence",
     "Chegg",
     "Chronosphere",
     "Ciena",
     "Cigna",
-    "Cipla",
     "Clari",
     "ClearTax",
     "Coforge",
@@ -65,7 +65,6 @@
     "Iterable",
     "KLA",
     "Keysight Technologies",
-    "LG Soft India",
     "LSEG",
     "LeadSquared",
     "Levi Strauss & Co.",
@@ -126,6 +125,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-30T20:57:40.237557+00:00",
+  "last_notice_utc": "2026-12-30T22:28:25.282616+00:00",
   "official_source_count": 757
 }
