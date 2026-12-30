@@ -3,9 +3,9 @@
   "failed_sources": [
     "3M",
     "AMD",
+    "ANZ",
     "Agilent Technologies",
     "Airbus India",
-    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -22,6 +22,7 @@
     "Bristol Myers Squibb",
     "Broadridge",
     "CME Group",
+    "CVS Health",
     "Cadence",
     "Chegg",
     "Chronosphere",
@@ -129,6 +130,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-30T12:43:20.171850+00:00",
+  "last_notice_utc": "2026-12-30T12:58:06.721814+00:00",
   "official_source_count": 757
 }
