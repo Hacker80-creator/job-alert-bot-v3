@@ -22,7 +22,6 @@
     "Bristol Myers Squibb",
     "Broadridge",
     "CME Group",
-    "CVS Health",
     "Cadence",
     "Chegg",
     "Chronosphere",
@@ -41,7 +40,9 @@
     "Cyient",
     "DBS Bank",
     "Darwinbox",
+    "Digit Insurance",
     "DocuSign",
+    "Dr. Reddy\u2019s Laboratories",
     "Epsilon",
     "Expleo",
     "F5",
@@ -66,6 +67,7 @@
     "KLA",
     "KaleidEO",
     "Keysight Technologies",
+    "LG Soft India",
     "LSEG",
     "LeadSquared",
     "Levi Strauss & Co.",
@@ -111,6 +113,7 @@
     "Sun Pharma",
     "Tata 1mg",
     "Tavant Technologies",
+    "Tessolve",
     "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
@@ -126,6 +129,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-30T10:07:20.954399+00:00",
+  "last_notice_utc": "2026-12-30T12:43:20.171850+00:00",
   "official_source_count": 757
 }
