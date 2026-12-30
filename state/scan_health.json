@@ -5,7 +5,6 @@
     "AMD",
     "Agilent Technologies",
     "Airbus India",
-    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -82,6 +81,7 @@
     "Motorola Solutions",
     "NXP Semiconductors",
     "Nasdaq",
+    "Niramai",
     "Novartis",
     "PepsiCo",
     "PhonePe",
@@ -93,7 +93,6 @@
     "Rackspace Technology",
     "Rakuten India",
     "Rapido",
-    "Raytheon Technologies",
     "Reverie Language Technologies",
     "Rockwell Automation",
     "Rupeek",
@@ -110,7 +109,6 @@
     "Sun Pharma",
     "Tata 1mg",
     "Tavant Technologies",
-    "Tessolve",
     "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
@@ -125,6 +123,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-30T12:42:43.091840+00:00",
+  "last_notice_utc": "2026-12-30T14:22:57.004223+00:00",
   "official_source_count": 732
 }
