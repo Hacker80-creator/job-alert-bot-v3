@@ -3,7 +3,6 @@
   "failed_sources": [
     "3M",
     "AMD",
-    "Acer",
     "Agilent Technologies",
     "Airbus India",
     "Amadeus",
@@ -39,6 +38,7 @@
     "Curefit",
     "Cyient",
     "DBS Bank",
+    "Darwinbox",
     "Digit Insurance",
     "DocuSign",
     "Dr. Reddy\u2019s Laboratories",
@@ -110,6 +110,7 @@
     "Sun Pharma",
     "Tata 1mg",
     "Tavant Technologies",
+    "Tessolve",
     "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
@@ -124,6 +125,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-30T10:06:45.985963+00:00",
+  "last_notice_utc": "2026-12-30T12:42:43.091840+00:00",
   "official_source_count": 732
 }
