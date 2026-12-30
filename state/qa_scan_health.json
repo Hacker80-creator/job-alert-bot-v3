@@ -5,6 +5,7 @@
     "AMD",
     "Agilent Technologies",
     "Airbus India",
+    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -56,7 +57,6 @@
     "Hightouch",
     "IBM",
     "IQVIA",
-    "Illumina",
     "Impetus Technologies",
     "Info Edge",
     "Intel",
@@ -93,7 +93,6 @@
     "Rackspace Technology",
     "Rakuten India",
     "Rapido",
-    "Raytheon Technologies",
     "Reverie Language Technologies",
     "Rockwell Automation",
     "Rupeek",
@@ -123,9 +122,8 @@
     "Workday",
     "ZS Associates",
     "Zendesk",
-    "Zoom",
-    "Zurich Insurance Group"
+    "Zoom"
   ],
-  "last_notice_utc": "2026-12-30T10:06:24.829476+00:00",
+  "last_notice_utc": "2026-12-30T12:27:55.855477+00:00",
   "official_source_count": 757
 }
