@@ -1,10 +1,13 @@
 {
   "allowlist_count": 966,
   "failed_sources": [
+    "10x Genomics",
     "3M",
     "AMD",
+    "Acko",
     "Agilent Technologies",
     "Airbus India",
+    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -123,6 +126,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-31T10:17:52.815377+00:00",
+  "last_notice_utc": "2026-12-31T12:23:55.033845+00:00",
   "official_source_count": 732
 }
