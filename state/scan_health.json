@@ -5,7 +5,6 @@
     "AMD",
     "Agilent Technologies",
     "Airbus India",
-    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -38,7 +37,6 @@
     "Curefit",
     "Cyient",
     "DBS Bank",
-    "Darwinbox",
     "Digit Insurance",
     "DocuSign",
     "Dr. Reddy\u2019s Laboratories",
@@ -64,9 +62,7 @@
     "KLA",
     "KaleidEO",
     "Keysight Technologies",
-    "LG Soft India",
     "LSEG",
-    "Lam Research",
     "LeadSquared",
     "Levi Strauss & Co.",
     "Livspace",
@@ -124,6 +120,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-31T21:07:01.837940+00:00",
+  "last_notice_utc": "2026-12-31T23:58:54.397942+00:00",
   "official_source_count": 732
 }
