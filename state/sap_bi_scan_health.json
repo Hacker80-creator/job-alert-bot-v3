@@ -54,6 +54,7 @@
     "GreyOrange",
     "HDFC ERGO",
     "HSBC",
+    "Hero MotoCorp",
     "Hightouch",
     "IBM",
     "IQVIA",
@@ -117,7 +118,6 @@
     "Thoughtworks",
     "Torry Harris Integration Solutions",
     "TransUnion",
-    "Tricentis",
     "Udemy",
     "Valeo",
     "Waters Corporation",
@@ -127,6 +127,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-31T21:22:05.343619+00:00",
+  "last_notice_utc": "2026-12-31T23:59:45.035303+00:00",
   "official_source_count": 757
 }
