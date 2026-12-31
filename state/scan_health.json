@@ -5,6 +5,7 @@
     "AMD",
     "Agilent Technologies",
     "Airbus India",
+    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -76,7 +77,6 @@
     "Motorola Solutions",
     "NXP Semiconductors",
     "Nasdaq",
-    "NetApp",
     "Novartis",
     "PepsiCo",
     "PhonePe",
@@ -101,9 +101,11 @@
     "Sonata Software",
     "Sony India Software Centre",
     "Spinny",
+    "Sun Life",
     "Sun Pharma",
     "Tata 1mg",
     "Tavant Technologies",
+    "Tessolve",
     "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
@@ -118,6 +120,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-30T22:13:37.739683+00:00",
+  "last_notice_utc": "2026-12-31T01:46:06.152336+00:00",
   "official_source_count": 732
 }
