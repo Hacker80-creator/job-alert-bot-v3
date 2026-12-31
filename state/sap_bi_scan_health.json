@@ -5,6 +5,7 @@
     "AMD",
     "Agilent Technologies",
     "Airbus India",
+    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -54,7 +55,6 @@
     "GreyOrange",
     "HDFC ERGO",
     "HSBC",
-    "Hero MotoCorp",
     "Hightouch",
     "IBM",
     "IQVIA",
@@ -69,7 +69,6 @@
     "Keysight Technologies",
     "LG Soft India",
     "LSEG",
-    "Lazada",
     "LeadSquared",
     "Levi Strauss & Co.",
     "Livspace",
@@ -115,6 +114,7 @@
     "Tata 1mg",
     "Tavant Technologies",
     "Tessolve",
+    "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
     "Torry Harris Integration Solutions",
@@ -129,6 +129,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-31T18:31:24.380920+00:00",
+  "last_notice_utc": "2026-12-31T18:49:59.045078+00:00",
   "official_source_count": 757
 }
