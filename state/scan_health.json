@@ -5,6 +5,7 @@
     "AMD",
     "Agilent Technologies",
     "Airbus India",
+    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -65,7 +66,7 @@
     "Keysight Technologies",
     "LG Soft India",
     "LSEG",
-    "Lazada",
+    "Lam Research",
     "LeadSquared",
     "Levi Strauss & Co.",
     "Livspace",
@@ -105,10 +106,10 @@
     "Sonata Software",
     "Sony India Software Centre",
     "Spinny",
+    "Sun Life",
     "Sun Pharma",
     "Tata 1mg",
     "Tavant Technologies",
-    "Tessolve",
     "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
@@ -123,6 +124,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-31T18:30:34.372387+00:00",
+  "last_notice_utc": "2026-12-31T21:07:01.837940+00:00",
   "official_source_count": 732
 }
