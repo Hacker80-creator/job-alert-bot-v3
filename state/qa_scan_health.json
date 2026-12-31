@@ -5,6 +5,7 @@
     "AMD",
     "Agilent Technologies",
     "Airbus India",
+    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -39,7 +40,6 @@
     "Curefit",
     "Cyient",
     "DBS Bank",
-    "Dana",
     "Darwinbox",
     "Digit Insurance",
     "DocuSign",
@@ -55,7 +55,6 @@
     "GreyOrange",
     "HDFC ERGO",
     "HSBC",
-    "Hero MotoCorp",
     "Hightouch",
     "IBM",
     "IQVIA",
@@ -68,7 +67,6 @@
     "KLA",
     "KaleidEO",
     "Keysight Technologies",
-    "LG Soft India",
     "LSEG",
     "LeadSquared",
     "Levi Strauss & Co.",
@@ -114,6 +112,7 @@
     "Sun Pharma",
     "Tata 1mg",
     "Tavant Technologies",
+    "Tessolve",
     "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
@@ -129,6 +128,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-31T18:20:57.946267+00:00",
+  "last_notice_utc": "2026-12-31T21:21:27.400211+00:00",
   "official_source_count": 757
 }
