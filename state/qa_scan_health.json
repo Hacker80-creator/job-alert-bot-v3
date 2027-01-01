@@ -3,7 +3,6 @@
   "failed_sources": [
     "3M",
     "AMD",
-    "Acer",
     "Agilent Technologies",
     "Airbus India",
     "Amadeus",
@@ -94,6 +93,7 @@
     "Postman",
     "Principal Financial Group",
     "Proofpoint",
+    "Quest Global",
     "Rackspace Technology",
     "Rakuten India",
     "Rapido",
@@ -107,6 +107,7 @@
     "Schneider Electric",
     "SentinelOne",
     "Shell",
+    "Siemens Healthineers",
     "Sonata Software",
     "Sony India Software Centre",
     "Spinny",
@@ -115,7 +116,7 @@
     "Tata 1mg",
     "Tavant Technologies",
     "Tessolve",
-    "The Coca-Cola Company",
+    "TestMu AI",
     "TheMathCompany",
     "Thoughtworks",
     "Torry Harris Integration Solutions",
@@ -130,6 +131,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2027-01-01T17:07:46.047803+00:00",
+  "last_notice_utc": "2027-01-01T20:43:39.853396+00:00",
   "official_source_count": 757
 }
