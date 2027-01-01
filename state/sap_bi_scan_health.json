@@ -21,6 +21,7 @@
     "Booking.com",
     "Bristol Myers Squibb",
     "Broadridge",
+    "CME Group",
     "CVS Health",
     "Cadence",
     "Chegg",
@@ -39,7 +40,6 @@
     "Curefit",
     "Cyient",
     "DBS Bank",
-    "Darwinbox",
     "DocuSign",
     "Dr. Reddy\u2019s Laboratories",
     "Epsilon",
@@ -116,7 +116,6 @@
     "Thoughtworks",
     "Torry Harris Integration Solutions",
     "TransUnion",
-    "Tricentis",
     "Udemy",
     "Valeo",
     "Waters Corporation",
@@ -124,9 +123,8 @@
     "Workday",
     "ZS Associates",
     "Zendesk",
-    "Zoom",
-    "Zurich Insurance Group"
+    "Zoom"
   ],
-  "last_notice_utc": "2027-01-01T17:22:42.429724+00:00",
+  "last_notice_utc": "2027-01-01T17:37:35.634790+00:00",
   "official_source_count": 757
 }
