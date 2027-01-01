@@ -3,6 +3,7 @@
   "failed_sources": [
     "3M",
     "AMD",
+    "Acer",
     "Agilent Technologies",
     "Airbus India",
     "Amadeus",
@@ -52,7 +53,6 @@
     "Genesys",
     "GitHub",
     "Gnani.ai",
-    "Gramener",
     "GreyOrange",
     "HDFC ERGO",
     "HSBC",
@@ -114,6 +114,7 @@
     "Sun Pharma",
     "Tata 1mg",
     "Tavant Technologies",
+    "Tessolve",
     "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
@@ -129,6 +130,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2027-01-01T12:54:38.218105+00:00",
+  "last_notice_utc": "2027-01-01T17:07:46.047803+00:00",
   "official_source_count": 757
 }
