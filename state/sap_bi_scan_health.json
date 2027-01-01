@@ -40,6 +40,7 @@
     "Curefit",
     "Cyient",
     "DBS Bank",
+    "Digit Insurance",
     "DocuSign",
     "Dr. Reddy\u2019s Laboratories",
     "Epsilon",
@@ -65,6 +66,7 @@
     "KLA",
     "KaleidEO",
     "Keysight Technologies",
+    "LG Soft India",
     "LSEG",
     "LeadSquared",
     "Levi Strauss & Co.",
@@ -111,11 +113,13 @@
     "Tata 1mg",
     "Tavant Technologies",
     "Tessolve",
+    "TestMu AI",
     "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
     "Torry Harris Integration Solutions",
     "TransUnion",
+    "Tricentis",
     "Udemy",
     "Valeo",
     "Waters Corporation",
@@ -125,6 +129,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2027-01-01T17:37:35.634790+00:00",
+  "last_notice_utc": "2027-01-01T20:44:19.991114+00:00",
   "official_source_count": 757
 }
