@@ -54,7 +54,6 @@
     "GreyOrange",
     "HDFC ERGO",
     "HSBC",
-    "Hero MotoCorp",
     "Hightouch",
     "IBM",
     "IQVIA",
@@ -67,7 +66,6 @@
     "KLA",
     "KaleidEO",
     "Keysight Technologies",
-    "LG Soft India",
     "LSEG",
     "LeadSquared",
     "Levi Strauss & Co.",
@@ -127,6 +125,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2026-12-31T23:59:45.035303+00:00",
+  "last_notice_utc": "2027-01-01T00:29:38.675929+00:00",
   "official_source_count": 757
 }
