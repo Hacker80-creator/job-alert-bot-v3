@@ -35,7 +35,6 @@
     "Cohesity",
     "CoinDCX",
     "Commonwealth Bank of Australia",
-    "Corning",
     "Costco Wholesale",
     "Coursera",
     "Curefit",
@@ -53,6 +52,7 @@
     "Genesys",
     "GitHub",
     "Gnani.ai",
+    "Gramener",
     "GreyOrange",
     "HDFC ERGO",
     "HSBC",
@@ -114,7 +114,6 @@
     "Sun Pharma",
     "Tata 1mg",
     "Tavant Technologies",
-    "Tessolve",
     "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
@@ -130,6 +129,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2027-01-01T07:50:08.050904+00:00",
+  "last_notice_utc": "2027-01-01T12:54:38.218105+00:00",
   "official_source_count": 757
 }
