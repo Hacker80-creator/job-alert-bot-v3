@@ -3,6 +3,7 @@
   "failed_sources": [
     "3M",
     "AMD",
+    "ANZ",
     "Agilent Technologies",
     "Airbus India",
     "Amadeus",
@@ -31,7 +32,6 @@
     "Clari",
     "ClearTax",
     "Coforge",
-    "Cognizant",
     "Cohesity",
     "CoinDCX",
     "Commonwealth Bank of Australia",
@@ -43,7 +43,6 @@
     "Darwinbox",
     "Digit Insurance",
     "DocuSign",
-    "Dr. Reddy\u2019s Laboratories",
     "Epsilon",
     "Expleo",
     "F5",
@@ -52,7 +51,6 @@
     "Genesys",
     "GitHub",
     "Gnani.ai",
-    "Gramener",
     "GreyOrange",
     "HDFC ERGO",
     "HSBC",
@@ -115,7 +113,6 @@
     "Tata 1mg",
     "Tavant Technologies",
     "Tessolve",
-    "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
     "Torry Harris Integration Solutions",
@@ -130,6 +127,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2027-01-01T08:19:32.349416+00:00",
+  "last_notice_utc": "2027-01-01T12:55:16.927844+00:00",
   "official_source_count": 757
 }
