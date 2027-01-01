@@ -15,6 +15,7 @@
     "Autodesk",
     "Automation Anywhere",
     "Avalara",
+    "Baxter",
     "Bayer",
     "Bentley Systems",
     "Blackhawk Network",
@@ -22,7 +23,9 @@
     "Bristol Myers Squibb",
     "Broadridge",
     "CME Group",
+    "CVS Health",
     "Cadence",
+    "Cargill",
     "Chegg",
     "Chronosphere",
     "Ciena",
@@ -50,6 +53,7 @@
     "GreyOrange",
     "HDFC ERGO",
     "HSBC",
+    "Hero MotoCorp",
     "Hightouch",
     "IBM",
     "IQVIA",
@@ -62,7 +66,6 @@
     "KLA",
     "KaleidEO",
     "Keysight Technologies",
-    "LG Soft India",
     "LSEG",
     "LeadSquared",
     "Levi Strauss & Co.",
@@ -120,6 +123,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2027-01-01T17:21:55.756951+00:00",
+  "last_notice_utc": "2027-01-01T20:43:26.677959+00:00",
   "official_source_count": 732
 }
