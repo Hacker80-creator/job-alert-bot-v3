@@ -3,7 +3,6 @@
   "failed_sources": [
     "3M",
     "AMD",
-    "ANZ",
     "Agilent Technologies",
     "Airbus India",
     "Amadeus",
@@ -44,6 +43,7 @@
     "Darwinbox",
     "Digit Insurance",
     "DocuSign",
+    "Dr. Reddy\u2019s Laboratories",
     "Epsilon",
     "Expleo",
     "F5",
@@ -52,7 +52,9 @@
     "Genesys",
     "GitHub",
     "Gnani.ai",
+    "Gramener",
     "GreyOrange",
+    "HDFC ERGO",
     "HSBC",
     "Hightouch",
     "IBM",
@@ -73,7 +75,6 @@
     "Livspace",
     "Logitech",
     "MUFG",
-    "Mankind Pharma",
     "Marlabs",
     "Marqeta",
     "Marvell Technology",
@@ -88,7 +89,6 @@
     "PepsiCo",
     "Persistent Systems",
     "PhonePe",
-    "Pine Labs",
     "Pixxel",
     "Porter",
     "Postman",
@@ -116,6 +116,7 @@
     "Tavant Technologies",
     "Tessolve",
     "The Coca-Cola Company",
+    "TheMathCompany",
     "Thoughtworks",
     "Torry Harris Integration Solutions",
     "TransUnion",
@@ -129,6 +130,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2027-01-01T08:05:04.738018+00:00",
+  "last_notice_utc": "2027-01-01T08:19:32.349416+00:00",
   "official_source_count": 757
 }
