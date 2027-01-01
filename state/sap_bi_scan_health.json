@@ -3,7 +3,6 @@
   "failed_sources": [
     "3M",
     "AMD",
-    "ANZ",
     "Agilent Technologies",
     "Airbus India",
     "Amadeus",
@@ -22,7 +21,6 @@
     "Booking.com",
     "Bristol Myers Squibb",
     "Broadridge",
-    "CME Group",
     "CVS Health",
     "Cadence",
     "Chegg",
@@ -32,6 +30,7 @@
     "Clari",
     "ClearTax",
     "Coforge",
+    "Cognizant",
     "Cohesity",
     "CoinDCX",
     "Commonwealth Bank of Australia",
@@ -41,8 +40,8 @@
     "Cyient",
     "DBS Bank",
     "Darwinbox",
-    "Digit Insurance",
     "DocuSign",
+    "Dr. Reddy\u2019s Laboratories",
     "Epsilon",
     "Expleo",
     "F5",
@@ -66,7 +65,6 @@
     "KLA",
     "KaleidEO",
     "Keysight Technologies",
-    "LG Soft India",
     "LSEG",
     "LeadSquared",
     "Levi Strauss & Co.",
@@ -113,6 +111,7 @@
     "Tata 1mg",
     "Tavant Technologies",
     "Tessolve",
+    "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
     "Torry Harris Integration Solutions",
@@ -125,8 +124,9 @@
     "Workday",
     "ZS Associates",
     "Zendesk",
-    "Zoom"
+    "Zoom",
+    "Zurich Insurance Group"
   ],
-  "last_notice_utc": "2027-01-01T12:55:16.927844+00:00",
+  "last_notice_utc": "2027-01-01T17:22:42.429724+00:00",
   "official_source_count": 757
 }
