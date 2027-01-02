@@ -3,9 +3,9 @@
   "failed_sources": [
     "3M",
     "AMD",
-    "Acer",
     "Agilent Technologies",
     "Airbus India",
+    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -47,6 +47,7 @@
     "Genesys",
     "GitHub",
     "Gnani.ai",
+    "Gramener",
     "GreyOrange",
     "HDFC ERGO",
     "HSBC",
@@ -96,7 +97,6 @@
     "S&P Global",
     "STMicroelectronics",
     "Sabre",
-    "SatSure",
     "Schneider Electric",
     "SentinelOne",
     "Shell",
@@ -121,6 +121,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2027-01-02T02:52:29.107864+00:00",
+  "last_notice_utc": "2027-01-02T07:33:21.041939+00:00",
   "official_source_count": 732
 }
