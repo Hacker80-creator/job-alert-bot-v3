@@ -5,7 +5,6 @@
     "AMD",
     "Agilent Technologies",
     "Airbus India",
-    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -39,8 +38,8 @@
     "Curefit",
     "Cyient",
     "DBS Bank",
+    "Digit Insurance",
     "DocuSign",
-    "Dr. Reddy\u2019s Laboratories",
     "Epsilon",
     "Expleo",
     "F5",
@@ -64,6 +63,7 @@
     "KLA",
     "KaleidEO",
     "Keysight Technologies",
+    "LG Soft India",
     "LSEG",
     "LeadSquared",
     "Levi Strauss & Co.",
@@ -109,6 +109,7 @@
     "Sun Pharma",
     "Tata 1mg",
     "Tavant Technologies",
+    "Tessolve",
     "The Coca-Cola Company",
     "TheMathCompany",
     "Thoughtworks",
@@ -124,6 +125,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2027-01-02T07:53:52.532607+00:00",
+  "last_notice_utc": "2027-01-02T11:49:59.564656+00:00",
   "official_source_count": 757
 }
