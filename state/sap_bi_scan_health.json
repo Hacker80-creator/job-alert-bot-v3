@@ -3,9 +3,9 @@
   "failed_sources": [
     "3M",
     "AMD",
+    "ANZ",
     "Agilent Technologies",
     "Airbus India",
-    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -31,6 +31,7 @@
     "Clari",
     "ClearTax",
     "Coforge",
+    "Cognizant",
     "Cohesity",
     "CoinDCX",
     "Commonwealth Bank of Australia",
@@ -42,6 +43,7 @@
     "Darwinbox",
     "Digit Insurance",
     "DocuSign",
+    "Dr. Reddy\u2019s Laboratories",
     "Epsilon",
     "Expleo",
     "F5",
@@ -82,7 +84,6 @@
     "Motorola Solutions",
     "NXP Semiconductors",
     "Nasdaq",
-    "Niramai",
     "Novartis",
     "PepsiCo",
     "Persistent Systems",
@@ -92,6 +93,7 @@
     "Postman",
     "Principal Financial Group",
     "Proofpoint",
+    "Qualitest",
     "Rackspace Technology",
     "Rakuten India",
     "Rapido",
@@ -128,6 +130,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2027-01-02T16:02:00.679013+00:00",
+  "last_notice_utc": "2027-01-02T16:23:13.506035+00:00",
   "official_source_count": 757
 }
