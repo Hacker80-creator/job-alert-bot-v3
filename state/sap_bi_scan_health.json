@@ -5,6 +5,7 @@
     "AMD",
     "Agilent Technologies",
     "Airbus India",
+    "Amadeus",
     "Ameriprise Financial",
     "Amplitude",
     "Analog Devices",
@@ -15,6 +16,7 @@
     "Automation Anywhere",
     "Avalara",
     "Bayer",
+    "Bentley Systems",
     "Blackhawk Network",
     "Booking.com",
     "Bristol Myers Squibb",
@@ -29,7 +31,6 @@
     "Clari",
     "ClearTax",
     "Coforge",
-    "Cognizant",
     "Cohesity",
     "CoinDCX",
     "Commonwealth Bank of Australia",
@@ -38,6 +39,7 @@
     "Curefit",
     "Cyient",
     "DBS Bank",
+    "Darwinbox",
     "Digit Insurance",
     "DocuSign",
     "Epsilon",
@@ -80,6 +82,7 @@
     "Motorola Solutions",
     "NXP Semiconductors",
     "Nasdaq",
+    "Niramai",
     "Novartis",
     "PepsiCo",
     "Persistent Systems",
@@ -125,6 +128,6 @@
     "Zendesk",
     "Zoom"
   ],
-  "last_notice_utc": "2027-01-02T11:49:59.564656+00:00",
+  "last_notice_utc": "2027-01-02T16:02:00.679013+00:00",
   "official_source_count": 757
 }
